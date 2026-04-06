@@ -3,7 +3,6 @@
         "allowJs": true,
         "checkJs": false,
         "outDir": "./dist",
-        "removeComments": true,
         "sourceMap": false,
         "target": "ES5"
     },
